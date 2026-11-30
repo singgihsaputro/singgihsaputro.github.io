@@ -20,16 +20,6 @@
     "group": "projects"
   },
   {
-    "name": "smart-worksheet",
-    "description": "Smart Worksheet by childplay — free, ad-free learning games and talking flash cards for young children, in the browser (Bahasa Indonesia)",
-    "language": "JavaScript",
-    "stars": 0,
-    "homepage": "https://ayokmain.my.id",
-    "archived": false,
-    "created": "2026-10-08",
-    "group": "projects"
-  },
-  {
     "name": "kids-activity-books",
     "description": "Printable activity books for ages 1-5, one folder per book",
     "language": "Python",
