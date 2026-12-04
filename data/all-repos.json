@@ -52,7 +52,7 @@
   {
     "name": "daily-projects",
     "description": "A small app a night, built by a scheduled cloud agent — Android, iOS, backend, web",
-    "language": "Kotlin",
+    "language": "Python",
     "stars": 0,
     "homepage": "",
     "archived": false,
