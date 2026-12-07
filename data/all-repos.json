@@ -1,5 +1,25 @@
 [
   {
+    "name": "InvoiceExtractor",
+    "description": "Offline invoice PDF reader: rule-based extraction with OCR for scans, field picker, validation and CSV export. React + Vite + Node.",
+    "language": "JavaScript",
+    "stars": 0,
+    "homepage": "",
+    "archived": false,
+    "created": "2026-12-07",
+    "group": "projects"
+  },
+  {
+    "name": "umkm-company-profile",
+    "description": "Sample of company profile for umkm",
+    "language": "CSS",
+    "stars": 0,
+    "homepage": "",
+    "archived": false,
+    "created": "2026-12-07",
+    "group": "projects"
+  },
+  {
     "name": "asbun-sdk",
     "description": "",
     "language": "Kotlin",
