@@ -1,5 +1,15 @@
 [
   {
+    "name": "pocket-arcade",
+    "description": "",
+    "language": "JavaScript",
+    "stars": 0,
+    "homepage": "",
+    "archived": false,
+    "created": "2026-12-16",
+    "group": "projects"
+  },
+  {
     "name": "InvoiceExtractor",
     "description": "Offline invoice PDF reader: rule-based extraction with OCR for scans, field picker, validation and CSV export. React + Vite + Node.",
     "language": "JavaScript",
