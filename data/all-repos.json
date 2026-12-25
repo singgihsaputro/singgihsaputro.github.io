@@ -1,5 +1,25 @@
 [
   {
+    "name": "robot-explore",
+    "description": "",
+    "language": "Python",
+    "stars": 0,
+    "homepage": "",
+    "archived": false,
+    "created": "2026-12-25",
+    "group": "projects"
+  },
+  {
+    "name": "zoids-lighter-zero-jakarta",
+    "description": "",
+    "language": "",
+    "stars": 0,
+    "homepage": "",
+    "archived": false,
+    "created": "2026-12-25",
+    "group": "projects"
+  },
+  {
     "name": "pocket-arcade",
     "description": "",
     "language": "JavaScript",
